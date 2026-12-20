@@ -142,7 +142,7 @@ jobs:
 
               companion object {
                   const val API_URL = "https://api.groq.com/openai/v1/chat/completions"
-                  const val MODEL = "llama-3.3-70b-versatile"
+                  const val MODEL = "openai/gpt-oss-120b"
                   val WAKE_WORDS = listOf("porky pine", "porkypine", "porkie pine", "pork pine", "porcupine")
                   const val SYSTEM = "You are Porky Pine, a voice assistant on the user's Android phone. " +
                       "Replies are read aloud, so use one or two short sentences with no markdown. " +
